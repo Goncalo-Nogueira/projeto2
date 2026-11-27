@@ -1,0 +1,43 @@
+
+body {
+    background-color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    margin: 20px;
+}
+
+
+h1, h2 {
+    color: #1a365d; 
+    font-family: serif;
+}
+
+h1 {
+    border-bottom: 2px solid #1a365d;
+    padding-bottom: 5px;
+}
+
+
+div {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.destaque {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 12px 15px;
+    margin: 15px 0;
+    border-left: 5px solid #ffebaa;
+    border-radius: 4px;
+}
+
+
+(/*Resposta pergunta 1: A regra mais difícil foi a background-color, e resolvi com ajuda externa*/)
+(/*Resposta pergunta 2: Apenas erros ortográficos, mas no que toca ao código tive problemas com as divisões, "<div>"*/)
+(/*Resposta pergunta 3: src é utilizado, no meu trabalho, para introduzir imagens, pelo menos 3 vezes. É uma
+ ligação da página de código a um ficheiro externo (interno à mesma pasta)*/)
